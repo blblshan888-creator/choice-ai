@@ -1,0 +1,39 @@
+{
+  "name": "choice-ai-v1-pilot",
+  "version": "1.0.1-pilot",
+  "private": true,
+  "packageManager": "pnpm@11.9.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "next build --webpack && playwright test && playwright test -c playwright.pilot.config.ts",
+    "generate:invites": "node scripts/generate-invite-codes.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "16.2.12",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "@tailwindcss/postcss": "^4.1.11",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.1.0",
+    "@types/node": "^22.10.5",
+    "@types/react": "^19.0.3",
+    "@types/react-dom": "^19.0.2",
+    "eslint": "^9.17.0",
+    "eslint-config-next": "16.2.12",
+    "jsdom": "^25.0.1",
+    "tailwindcss": "^4.1.11",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
