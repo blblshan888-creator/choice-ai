@@ -1,0 +1,3 @@
+export const dynamic = "force-dynamic";
+
+export default function SupportPage() { const email = process.env.SUPPORT_EMAIL; return <section className="mx-auto max-w-2xl game-panel p-6 sm:p-9"><div className="pixel-panel-title"><span>PILOT SUPPORT</span><span>3 TESTERS</span></div><h1 className="page-title mt-6">试运行支持</h1><p className="body-muted mt-3">请优先在推荐结果页提交反馈，并把问题发生时间、操作步骤和截图发给邀请你参加测试的联系人。不要在反馈里填写身份证、银行卡或精确住址。</p><div className="reason-box mt-6"><b>遇到定位问题</b><ul><li>确认使用 HTTPS 地址</li><li>检查手机和浏览器的位置权限</li><li>仍失败时改为输入商圈</li></ul></div>{email && <a className="btn-primary mt-6" href={`mailto:${email}`}>发送支持邮件</a>}</section>; }
